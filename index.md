@@ -38,31 +38,9 @@ My research investigates the relationship between **individual vulnerability and
 
 ### Recent News
 
-* **[Dec 2025]** First author of comprehensive survey paper **“A Survey on Adversarial Multi-Agent Deep Reinforcement Learning”** (with L. El Bouga, A. Andam, M. Essoullami, D. Benhlima, J. Bentahar, and M. Hedabou), currently under **major revision at *ACM Computing Surveys (ACM CSUR)***.
-* **[Oct 2025]** Presented research poster on *Adversarial Attacks and Defenses in Multi-Agent Deep Reinforcement Learning* at the **UM6P Doctoral Days 2025** (Benguerir). [<a href="https://drive.google.com/file/d/1qRYIgG5URSCmis2cHR3FswqYwdiuUNZD/view?usp=drive_link" target="_blank"><i class="fas fa-file-pdf"></i> Poster PDF</a>]
-
----
-
-### Research Spotlight
-
-<div class="research-entry">
-  <h4>A Survey on Adversarial Multi-Agent Deep Reinforcement Learning</h4>
-  <div class="authors"><strong>Hamza Ba-mohammed</strong>, Latifa El Bouga, Amine Andam, Mostapha Essoullami, Douae Benhlima, Jamal Bentahar, Mustapha Hedabou</div>
-  <div class="venue"><i class="fas fa-hourglass-half"></i> Under Major Revision — ACM Computing Surveys (ACM CSUR)</div>
-  <div class="abstract">
-    A comprehensive synthesis connecting multi-agent decision models (Markov games, POSGs, Dec-POMDPs) to game-theoretic solution concepts. Develops a multi-dimensional attack taxonomy, examines threat-model access assumptions, provides a functional defense categorization (robustness evaluation vs. enhancement), and critically reviews published empirical benchmarks.
-  </div>
-  <div style="margin-top: 0.8em; display: flex; gap: 8px; flex-wrap: wrap;">
-    <a href="https://drive.google.com/file/d/1qRYIgG5URSCmis2cHR3FswqYwdiuUNZD/view?usp=drive_link" class="btn btn--primary btn--small" target="_blank"><i class="fas fa-file-pdf"></i> Conference Poster (PDF)</a>
-    <a href="https://github.com/HamBa-m/sci-scraper" class="btn btn--inverse btn--small" target="_blank"><i class="fab fa-github"></i> Companion Tool: sci-scraper</a>
-  </div>
-</div>
-
-<div class="research-entry">
-  <h4>Adversarial Robustness in Cooperative Multi-Agent Learning</h4>
-  <div class="authors"><strong>Hamza Ba-mohammed</strong> (Doctoral Research, CC UM6P)</div>
-  <div class="venue"><i class="fas fa-robot"></i> Doctoral Investigation (2024 – Present)</div>
-  <div class="abstract">
-    Investigating the propagation of localized observation perturbations in cooperative teams. Developing an analytical formulation distinguishing effects on targeted agents, peer reactions, and collective team performance under policy heterogeneity and communication constraints, paired with simulation-based experiments in multi-agent environments.
-  </div>
-</div>
+* **[Dec 2026]** Published [Bio-Inspired Swarms, Distributed AI, and Akvan](/human/bio-inspired-swarms-and-akvan/) — a perspective on collective robotics, Artificial Immune Systems, and distributed LLM worms.
+* **[Dec 2026]** Published [On Education in the AI Era](/human/education-in-the-ai-era/) on cognitive load, human expertise, and verifying black-box AI systems.
+* **[Nov 2026]** Released **ScrollSwarm** (minimal 2D communicative MARL environment) and published [Scientific Research in the AI Era](/human/scientific-research-in-the-ai-era/).
+* **[Jun 2026]** Published [PhD at UM6P: A Guide for Aspiring Researchers](/human/phd-um6p/).
+* **[Dec 2025]** First-authored *“A Survey on Adversarial Multi-Agent Deep Reinforcement Learning”*, currently under **major revision at *ACM Computing Surveys (ACM CSUR)***. ([`sci-scraper`](https://github.com/HamBa-m/sci-scraper))
+* **[Oct 2025]** Presented doctoral research poster at **UM6P Doctoral Days 2025** (Benguerir). ([Poster PDF](https://drive.google.com/file/d/1qRYIgG5URSCmis2cHR3FswqYwdiuUNZD/view?usp=drive_link))
