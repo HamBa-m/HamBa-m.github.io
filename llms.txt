@@ -1,0 +1,40 @@
+# Hamza Ba-mohammed
+
+> Personal academic website of Hamza Ba-mohammed, PhD Candidate in Artificial Intelligence at the College of Computing, Mohammed VI Polytechnic University (UM6P), Morocco. Research focuses on adversarial robustness in cooperative multi-agent reinforcement learning (MARL), observation perturbation propagation, parameter sharing and behavioral diversity, inter-agent communication, and adaptive execution-time defense.
+
+Base URL: https://hambam.top/
+
+Affiliation: College of Computing (CC), Mohammed VI Polytechnic University (UM6P), Benguerir/Rabat, Morocco.
+Co-supervisors: Prof. Mustapha Hedabou (UM6P) and Prof. Jamal Bentahar (Khalifa University & Concordia University).
+ORCID: https://orcid.org/0000-0003-1454-0801
+Email: hamza.bamohammed@um6p.ma
+
+## Core Pages
+- [Home](https://hambam.top/): Overview, research focus, affiliation, and latest news.
+- [Research & Publications](research/): Doctoral research agenda, guiding research questions, survey manuscript, and prior research work.
+- [Curriculum Vitae](cv/): Full academic CV including education, research experience, publications, projects, skills, awards, open-source contributions, leadership, and talks.
+- [Official CV (PDF)](assets/cv/Hamza_Ba-mohammed_CV.pdf): Downloadable two-page research CV.
+- [Writing & Perspectives](writing/): Essays, research perspectives, and long-form guides.
+- [Academic & Pedagogical Resources](resources/): Lecture slides, handbooks, competitive programming problem sets, and recorded talks.
+- [About](about/): Academic background and research philosophy.
+- [Contact](contact/): Contact details and collaboration interests.
+
+## Research & Publications
+- [A Survey on Adversarial Multi-Agent Deep Reinforcement Learning](research/#doctoral-publications): First-authored manuscript under major revision at ACM Computing Surveys (CSUR); companion pipeline at https://github.com/HamBa-m/sci-scraper and doctoral days poster at https://drive.google.com/file/d/1qRYIgG5URSCmis2cHR3FswqYwdiuUNZD/view?usp=drive_link.
+- [Assessing the Evolution of Meteorological Seasons and Climate Changes Using Hierarchical Clustering](https://link.springer.com/chapter/10.1007/978-3-031-48573-2_17): Peer-reviewed conference paper in ICAISE 2023, Lecture Notes in Networks and Systems, vol. 838, pp. 117–123, Springer, 2024.
+- [A Distributed Framework of Exoplanet Detection using Semi-Supervised Machine Learning](https://afas2024.sched.com/2024-04-16/list/descriptions/venue/Amphi+10): Oral presentation, African Astronomical Society (AfAS), April 2024.
+
+## Writing & Perspectives
+- [Bio-Inspired Swarms, Distributed AI, and Akvan](human/bio-inspired-swarms-and-akvan/): Perspective on collective robotics tools (SND, VMAS, HetGPPO), Artificial Immune Systems, and Akvan, a proof-of-concept distributed LLM worm (December 27, 2026).
+- [On Education in the AI Era](human/education-in-the-ai-era/): Essay on cognitive load, human expertise, and verifying black-box AI systems lacking formal guarantees (December 1, 2026).
+- [Scientific Research in the AI Era](human/scientific-research-in-the-ai-era/): Essay on fast AI adoption versus slow academic adaptation across peer review, open source, arXiv, and research funding (November 25, 2026).
+- [PhD at UM6P: A Guide for Aspiring Researchers](human/phd-um6p/): Long-form guide covering UM6P research centers, selection committees, and doctoral life (June 16, 2026).
+
+## Profiles & Open-Source
+- [GitHub](https://github.com/HamBa-m): Research codebases, environments, and open-source tools.
+- [Google Scholar](https://scholar.google.com/citations?user=NdATUncAAAAJ): Scholar profile and citation record.
+- [ORCID](https://orcid.org/0000-0003-1454-0801): Persistent researcher identifier.
+- [LinkedIn](https://linkedin.com/in/hambam): Professional profile and articles.
+- [PettingZoo PR #1559](https://github.com/Farama-Foundation/PettingZoo/pull/1559): Authored native SyncParallelVectorEnv and AsyncParallelVectorEnv runners.
+- [Time-LLM PR #22](https://github.com/KimMeen/Time-LLM/pull/22): Accepted fix to an LLM-call issue affecting resource usage.
+- [Microsoft Azure Docs PR #121473](https://github.com/MicrosoftDocs/azure-docs/pull/121473): Fix in Smart OCR tutorial code.

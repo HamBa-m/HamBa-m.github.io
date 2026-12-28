@@ -8,8 +8,8 @@ Quick reference checklists to keep every page in sync whenever new content is ad
 
 | When you add… | Automatic | Update manually |
 |---|---|---|
-| **New article / essay** | Homepage **Recent News** (`index.md` pulls `site.posts`) | `_posts/YYYY-MM-DD-slug.md`, `_pages/writing.md` |
-| **New paper / preprint** | Homepage **Recent News** (once added to `_data/news.yml`) | `_pages/research.md`, `_pages/cv.md`, `_data/news.yml`, `assets/cv/Hamza_Ba-mohammed_CV.pdf` |
+| **New article / essay** | Homepage **Recent News** (`index.md` pulls `site.posts`) | `_posts/YYYY-MM-DD-slug.md`, `_pages/writing.md`, `llms.txt` |
+| **New paper / preprint** | Homepage **Recent News** (once added to `_data/news.yml`) | `_pages/research.md`, `_pages/cv.md`, `_data/news.yml`, `llms.txt`, `assets/cv/Hamza_Ba-mohammed_CV.pdf` |
 | **New talk / workshop / poster** | Homepage **Recent News** (if added to `_data/news.yml`) | `_pages/resources.md`, `_pages/cv.md`, `_data/news.yml` (if notable) |
 | **New handbook / problem set** | — | `_pages/resources.md` |
 | **New project / open-source PR** | Homepage **Recent News** (if added to `_data/news.yml`) | `_pages/cv.md`, `_pages/research.md` (if research-related), `_data/news.yml` (if notable) |
