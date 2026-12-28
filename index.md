@@ -38,25 +38,26 @@ My research investigates the relationship between **individual vulnerability and
 
 ### Recent News
 
-{%- capture raw_news -%}
-{%- for post in site.posts -%}
+{% capture raw_news %}
+{% for post in site.posts %}
 {{ post.date | date: "%Y-%m-%d" }}||<strong>[{{ post.date | date: "%b %Y" }}]</strong> Published <a href="{{ post.url | relative_url }}">{{ post.title }}</a>.
 ~~ITEM~~
-{%- endfor -%}
-{%- for item in site.data.news -%}
+{% endfor %}
+{% for item in site.data.news %}
 {{ item.date | date: "%Y-%m-%d" }}||<strong>[{{ item.date | date: "%b %Y" }}]</strong> {{ item.text }}
 ~~ITEM~~
-{%- endfor -%}
-{%- endcapture -%}
-{%- assign sorted_news = raw_news | split: "~~ITEM~~" | sort | reverse -%}
+{% endfor %}
+{% endcapture %}
+{% assign sorted_news = raw_news | split: "~~ITEM~~" | sort | reverse %}
+
 <ul>
-{%- assign shown = 0 -%}
-{%- for entry in sorted_news -%}
-  {%- assign clean_entry = entry | strip -%}
-  {%- if clean_entry != "" and shown < 6 -%}
-    {%- assign parts = clean_entry | split: "||" -%}
-    <li>{{ parts[1] }}</li>
-    {%- assign shown = shown | plus: 1 -%}
-  {%- endif -%}
-{%- endfor -%}
+{% assign shown = 0 %}
+{% for entry in sorted_news %}
+  {% assign clean_entry = entry | strip %}
+  {% if clean_entry != "" and shown < 6 %}
+    {% assign parts = clean_entry | split: "||" %}
+  <li>{{ parts[1] }}</li>
+    {% assign shown = shown | plus: 1 %}
+  {% endif %}
+{% endfor %}
 </ul>
