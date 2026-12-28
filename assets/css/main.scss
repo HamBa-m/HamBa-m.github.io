@@ -14,20 +14,20 @@ $link-color: #2b547e;
 // Import the Main Theme
 @import "minimal-mistakes";
 
-/* Lock root typography scale (prevents Minimal Mistakes from inflating desktop text to 20.625px) */
+/* Lock root typography scale for a crisp, compact academic layout */
 html {
-  font-size: 15px !important;
+  font-size: 14px !important;
 
   @media (min-width: 48em) {
-    font-size: 15px !important;
+    font-size: 14.5px !important;
   }
 
   @media (min-width: 64em) {
-    font-size: 16px !important;
+    font-size: 15px !important;
   }
 
   @media (min-width: 80em) {
-    font-size: 16px !important;
+    font-size: 15px !important;
   }
 }
 
@@ -424,10 +424,34 @@ html[data-theme="dark"] {
   .author__bio {
     color: #94a3b8 !important;
   }
-  .author__urls a {
+  .author__urls {
     color: #cbd5e1 !important;
-    &:hover {
+
+    li,
+    a {
+      color: #cbd5e1 !important;
+    }
+
+    i,
+    .fa,
+    .fas,
+    .fab,
+    .far,
+    .svg-inline--fa {
+      color: #94a3b8 !important;
+    }
+
+    a:hover {
       color: #38bdf8 !important;
+
+      i,
+      .fa,
+      .fas,
+      .fab,
+      .far,
+      .svg-inline--fa {
+        color: #38bdf8 !important;
+      }
     }
   }
 
