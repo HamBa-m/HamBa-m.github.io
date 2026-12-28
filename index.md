@@ -38,9 +38,25 @@ My research investigates the relationship between **individual vulnerability and
 
 ### Recent News
 
-* **[Dec 2026]** Published [Bio-Inspired Swarms, Distributed AI, and Akvan](/human/bio-inspired-swarms-and-akvan/) — a perspective on collective robotics, Artificial Immune Systems, and distributed LLM worms.
-* **[Dec 2026]** Published [On Education in the AI Era](/human/education-in-the-ai-era/) on cognitive load, human expertise, and verifying black-box AI systems.
-* **[Nov 2026]** Released **ScrollSwarm** (minimal 2D communicative MARL environment) and published [Scientific Research in the AI Era](/human/scientific-research-in-the-ai-era/).
-* **[Jun 2026]** Published [PhD at UM6P: A Guide for Aspiring Researchers](/human/phd-um6p/).
-* **[Dec 2025]** First-authored *“A Survey on Adversarial Multi-Agent Deep Reinforcement Learning”*, currently under **major revision at *ACM Computing Surveys (ACM CSUR)***. ([`sci-scraper`](https://github.com/HamBa-m/sci-scraper))
-* **[Oct 2025]** Presented doctoral research poster at **UM6P Doctoral Days 2025** (Benguerir). ([Poster PDF](https://drive.google.com/file/d/1qRYIgG5URSCmis2cHR3FswqYwdiuUNZD/view?usp=drive_link))
+{%- capture raw_news -%}
+{%- for post in site.posts -%}
+{{ post.date | date: "%Y-%m-%d" }}||<strong>[{{ post.date | date: "%b %Y" }}]</strong> Published <a href="{{ post.url | relative_url }}">{{ post.title }}</a>.
+~~ITEM~~
+{%- endfor -%}
+{%- for item in site.data.news -%}
+{{ item.date | date: "%Y-%m-%d" }}||<strong>[{{ item.date | date: "%b %Y" }}]</strong> {{ item.text }}
+~~ITEM~~
+{%- endfor -%}
+{%- endcapture -%}
+{%- assign sorted_news = raw_news | split: "~~ITEM~~" | sort | reverse -%}
+<ul>
+{%- assign shown = 0 -%}
+{%- for entry in sorted_news -%}
+  {%- assign clean_entry = entry | strip -%}
+  {%- if clean_entry != "" and shown < 6 -%}
+    {%- assign parts = clean_entry | split: "||" -%}
+    <li>{{ parts[1] }}</li>
+    {%- assign shown = shown | plus: 1 -%}
+  {%- endif -%}
+{%- endfor -%}
+</ul>

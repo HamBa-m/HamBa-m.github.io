@@ -1,0 +1,14 @@
+# Non-post milestones displayed in the homepage "Recent News" section.
+# Blog posts in _posts/ are merged and sorted here automatically at build time.
+# Format:
+#   - date: YYYY-MM-DD
+#     text: "HTML/text summary shown after [Mon YYYY]"
+
+- date: 2026-11-01
+  text: 'Released <strong>ScrollSwarm</strong>, a minimal 2D environment of communicative autonomous agents for MARL training and evaluation.'
+
+- date: 2025-12-01
+  text: 'First-authored <em>“A Survey on Adversarial Multi-Agent Deep Reinforcement Learning”</em>, currently under <strong>major revision at <em>ACM Computing Surveys (ACM CSUR)</em></strong>. (<a href="https://github.com/HamBa-m/sci-scraper" target="_blank"><code>sci-scraper</code></a>)'
+
+- date: 2025-10-01
+  text: 'Presented doctoral research poster at <strong>UM6P Doctoral Days 2025</strong> (Benguerir). (<a href="https://drive.google.com/file/d/1qRYIgG5URSCmis2cHR3FswqYwdiuUNZD/view?usp=drive_link" target="_blank">Poster PDF</a>)'
