@@ -1,7 +1,7 @@
 ---
 layout: single
 title: "Curriculum Vitae"
-description: "Curriculum Vitae of Hamza Ba-mohammed — Doctoral researcher at UM6P, engineering background from ENSIAS, research experience, publications, awards, and leadership."
+description: "Curriculum Vitae of Hamza Ba-mohammed — Doctoral researcher at UM6P, engineering background from ENSIAS, research experience, publications, projects, skills, awards, and leadership."
 permalink: /cv/
 redirect_from:
   - /cv/projects/
@@ -26,34 +26,41 @@ toc_label: "CV Sections"
 
 <div class="action-buttons" style="margin-bottom: 1.5em;">
   <a href="mailto:hamza.bamohammed@um6p.ma" class="btn btn--inverse"><i class="fas fa-envelope"></i> hamza.bamohammed@um6p.ma</a>
+  <a href="https://linkedin.com/in/hambam" class="btn btn--inverse" target="_blank"><i class="fab fa-linkedin"></i> LinkedIn</a>
   <a href="https://scholar.google.com/citations?user=NdATUncAAAAJ" class="btn btn--inverse" target="_blank"><i class="fas fa-graduation-cap"></i> Google Scholar</a>
   <a href="https://orcid.org/0000-0003-1454-0801" class="btn btn--inverse" target="_blank"><i class="fab fa-orcid"></i> ORCID</a>
-  <a href="https://github.com/hamba-m" class="btn btn--inverse" target="_blank"><i class="fab fa-github"></i> GitHub</a>
+  <a href="https://github.com/HamBa-m" class="btn btn--inverse" target="_blank"><i class="fab fa-github"></i> GitHub</a>
 </div>
+
+---
+
+## Research Interests
+
+Adversarial robustness of cooperative multi-agent reinforcement learning (MARL); parameter sharing and behavioral diversity; inter-agent communication; adaptive test-time defense; secure distributed intelligence for networks and embedded systems.
 
 ---
 
 ## Education
 
-### **Ph.D. in Computer Science / Artificial Intelligence**
-* **Institution:** [College of Computing (CC)](https://cc.um6p.ma/), Mohammed VI Polytechnic University (UM6P), Morocco
-* **Period:** 2024 – Present (Expected 2028)
+### **Ph.D. in Artificial Intelligence**
+* **Institution:** [College of Computing (CC)](https://cc.um6p.ma/), Mohammed VI Polytechnic University (UM6P), Benguerir, Morocco
+* **Period:** Oct 2024 – Present (Expected completion: September 2028)
 * **Thesis Topic:** Adversarial Robustness in Cooperative Multi-Agent Learning
 * **Supervisors:**
   * [Prof. Mustapha Hedabou](https://scholar.google.com/citations?user=E-YKy3AAAAAJ&hl=en&oi=ao) — Mohammed VI Polytechnic University (UM6P), Morocco
   * [Prof. Jamal Bentahar](https://scholar.google.com/citations?user=0P3u800AAAAJ&hl=en&oi=ao) — Khalifa University, UAE & Concordia University, Canada
 
-### **State-Engineer Diploma in Artificial Intelligence Engineering (Diplôme d'Ingénieur d'État en Intelligence Artificielle)**
-* **Institution:** [Higher National School of Computer Science and Systems Analysis (ENSIAS)](http://ensias.um5.ac.ma/), Rabat, Morocco
-* **Period:** 2021 – 2024
+### **Master of Engineering / State-Engineer Diploma in Computer Science and Artificial Intelligence**
+* **Institution:** [Higher National School of Computer Science and Systems Analysis (ENSIAS)](http://ensias.um5.ac.ma/), Mohammed V University (UM5R), Rabat, Morocco
+* **Period:** Sep 2021 – Jul 2024
 * **Accreditation:** Five-year post-secondary national diploma accredited as equivalent to an M.Sc. in Engineering (Research Track: 2IA)
 * **Graduation Jury:** Dr. Abdelatif El Afia (Supervisor), Dr. Ilham Berrada (Director), Dr. Mohamed Naoum <a href="/assets/images/gallery/graduation_jury.jpg" target="_blank" class="proof-link"><i class="fas fa-camera"></i> Defense Jury</a>
 
 ### **Classes Préparatoires aux Grandes Écoles (CPGE)**
 * **Institution:** Centre CPGE Moulay Youssef, Rabat, Morocco
-* **Period:** 2019 – 2021
-* **Track:** MPSI / MP (Mathematics, Physics, and Industrial Sciences)
-* **National Exam:** Admitted via the Concours National Commun (CNC) to national engineering institutions
+* **Period:** Sep 2019 – Jun 2021
+* **Track:** Mathematics and Physics (MPSI / MP)
+* **National Exam:** National competitive examination (Concours National Commun, CNC), with distinction
 
 ### **Baccalauréat Scientifique (French Option)**
 * **Institution:** Lycée Moulay Youssef, Rabat, Morocco
@@ -66,77 +73,109 @@ toc_label: "CV Sections"
 ## Research & Professional Experience
 
 ### **Doctoral Researcher**
-* **Institution:** College of Computing, UM6P, Morocco
-* **Period:** 2024 – Present
-* Theoretical and empirical investigation of adversarial robustness, observation perturbation propagation, behavioral heterogeneity, and execution-time protection in cooperative MARL.
-* First author of the comprehensive survey *“A Survey on Adversarial Multi-Agent Deep Reinforcement Learning”* (*under major revision at ACM Computing Surveys*).
+* **Institution:** College of Computing, UM6P, Rabat/Benguerir, Morocco
+* **Period:** Oct 2024 – Present
+* Investigate how input perturbations affect individual agents, propagate to their peers, and change team performance in cooperative MARL.
+* Conduct controlled experiments on parameter sharing versus parameter isolation and inter-agent communication across 4 continuous robotic control tasks in VMAS.
+* Develop theoretical and empirical characterizations of local sensitivity and propagation, examining their relationship to observed performance degradation.
+* Develop a survey of adversarial multi-agent deep reinforcement learning; current manuscript under major revision at *ACM Computing Surveys*.
 * Presented doctoral research poster at UM6P Doctoral Days 2025 (Benguerir). <a href="https://drive.google.com/file/d/1qRYIgG5URSCmis2cHR3FswqYwdiuUNZD/view?usp=drive_link" target="_blank" class="proof-link"><i class="fas fa-file-pdf"></i> Poster (PDF)</a> <a href="/assets/images/gallery/doctoral_days_2025.jpeg" target="_blank" class="proof-link"><i class="fas fa-camera"></i> Event Photo</a>
 
 ### **AI Research Intern (Engineering Capstone)**
-* **Lab:** [AI Movement — International AI Center of Morocco](https://aim.um6p.ma/en/home/), UM6P, Rabat <a href="/assets/images/gallery/ai_mov.jpg" target="_blank" class="proof-link"><i class="fas fa-camera"></i> Lab Photo</a>
+* **Lab:** [Ai Movement — International AI Center of Morocco](https://aim.um6p.ma/en/home/), UM6P, Rabat, Morocco <a href="/assets/images/gallery/ai_mov.jpg" target="_blank" class="proof-link"><i class="fas fa-camera"></i> Lab Photo</a>
 * **Period:** Feb 2024 – Aug 2024
-* Modeled collaborative target acquisition and coverage optimization in Agile Earth Observation Satellite (AEOS) constellations as a Decentralized Partially Observable Markov Decision Process (Dec-POMDP).
-* Extended and maintained the PyLEO simulation environment; evaluated single-agent RL baselines (independent DQN, DDPG) and centralized-training-with-decentralized-execution multi-agent algorithms (MADDPG) under observation and communication constraints.
+* Developed and improved a multi-agent deep reinforcement learning algorithm for agile Earth-observation satellites.
+* Worked with PyTorch, OpenAI Gym, MAPPO, MADDPG, MADQN, LSTM, GRU, and Dec-POMDPs.
 
-### **Independent AI Consultant & Advisor**
-* **Context:** Independent Advisory (Morocco & Remote)
-* **Period:** 2023 – 2024
-* Advised engineering teams and startups on AI system architecture, machine learning roadmaps, NLP/LLM integration, and algorithmic feasibility prior to commencing doctoral studies.
+### **AI Consultant — AY Automate**
+* **Context:** Applied AI solutions for international clients (Remote)
+* **Period:** Nov 2023 – Jun 2025
+* Developed a teaching assistant using retrieval-augmented generation and OCR, and machine-learning solutions for sports prediction and sales forecasting.
+* Used Azure AI, Python, TensorFlow, scikit-learn, pandas, and Streamlit to build and deliver applied AI tools.
 
-### **Research Assistant Intern**
-* **Lab:** [AI Movement](https://aim.um6p.ma/en/home/), UM6P, Rabat
+### **AI Research Assistant**
+* **Lab:** [Ai Movement](https://aim.um6p.ma/en/home/), UM6P, Rabat, Morocco
 * **Period:** Jun 2023 – Oct 2023
-* Investigated decentralized reinforcement learning models for distributed nano-satellite networks in low Earth orbit.
+* Developed a physics-based simulation package for low-Earth-orbit satellite swarms, incorporating Keplerian orbital dynamics, geodetic coordinate transformations, and inter-satellite communication.
+* Implemented satellite attitude modeling and control using Euler angles to support multi-agent reinforcement learning experiments.
 
-### **Data Scientist Intern**
-* **Company:** Architeo (Remote)
+### **Data Engineering Intern**
+* **Company:** ARCHITEO (Remote, Morocco)
 * **Period:** Sep 2022 – Oct 2022
-* Built conversational NLP models using the RASA framework with automated MLOps pipelines.
+* Collected and prepared training data for a website chatbot using RASA and NLP tools.
 
-### **Software Engineer Intern**
-* **Institution:** [National Center of Energy, Nuclear Sciences and Nuclear Technologies (CNESTEN)](https://www.cnesten.org.ma), Kenitra, Morocco
-* **Period:** Jun 2022 – Aug 2022
-* Engineered a supervisory real-time telemetry system for Radiation Portal Monitors (RPM) at nuclear facility checkpoints using TCP/IP networking, IoT microcontrollers, and full-stack interfaces.
+### **Software Engineering Intern**
+* **Institution:** [National Center of Nuclear Studies (CNESTEN)](https://www.cnesten.org.ma), Kenitra, Morocco
+* **Period:** Jul 2022 – Sep 2022
+* Developed an IoT architecture for remote, real-time monitoring of radiation portal monitors using Django, databases, WebSockets, TCP/IP, and embedded platforms.
 
 ---
 
-## Publications & Preprints
+## Publications & Research Outputs
 
-### **Manuscripts Under Review**
+### **Manuscripts**
 * **A Survey on Adversarial Multi-Agent Deep Reinforcement Learning**  
-  **Hamza Ba-mohammed**, Latifa El Bouga, Amine Andam, Mostapha Essoullami, Douae Benhlima, Jamal Bentahar, Mustapha Hedabou.  
-  *ACM Computing Surveys* (ACM CSUR), Under Major Revision.  
-  *Provides a comprehensive multi-dimensional attack taxonomy, functional defense categorization (robustness evaluation vs. enhancement), threat-model access analysis, and benchmark evaluation in adversarial MARL. Companion pipeline open-sourced at [`github.com/HamBa-m/sci-scraper`](https://github.com/HamBa-m/sci-scraper).*
+  H. Ba-mohammed, L. El Bouga, A. Andam, M. Essoullami, D. Benhlima, J. Bentahar, and M. Hedabou.  
+  *ACM Computing Surveys (CSUR)*, under major revision.  
+  *Companion literature collection pipeline open-sourced at [`github.com/HamBa-m/sci-scraper`](https://github.com/HamBa-m/sci-scraper).*
 
-### **Peer-Reviewed Conference Proceedings**
+### **Published Conference Paper**
 * **Assessing the Evolution of Meteorological Seasons and Climate Changes Using Hierarchical Clustering**  
-  M. Lazaar, **H. Ba-mohammed**, H. Filali, Y.E.M.E. Alami.  
-  *Proceedings of the International Conference on Artificial Intelligence & Smart Environment (ICAISE 2024)*, Lecture Notes in Networks and Systems, Springer. [DOI: 10.1007/978-3-031-48573-2_17](https://link.springer.com/chapter/10.1007/978-3-031-48573-2_17)
+  M. Lazaar, H. Ba-mohammed, H. Filali, and Y. El Madani El Alami.  
+  In *Artificial Intelligence, Data Science and Applications (ICAISE 2023)*, Lecture Notes in Networks and Systems, vol. 838, pp. 117–123. Springer, 2024. [DOI: 10.1007/978-3-031-48573-2_17](https://link.springer.com/chapter/10.1007/978-3-031-48573-2_17)
+
+### **Research Presentation**
+* **A Distributed Framework of Exoplanet Detection using Semi-Supervised Machine Learning**  
+  Oral presentation, African Astronomical Society (AfAS), April 2024. [Conference programme](https://afas2024.sched.com/2024-04-16/list/descriptions/venue/Amphi+10)
+
+---
+
+## Selected Projects
+
+* **ScrollSwarm** *(Nov 2026)* — Developed a minimal 2D environment of communicative autonomous agents for MARL training and evaluation.
+* **ExoWeb.AI** *(Oct 2023)* — Developed a distributed framework for exoplanet detection using self-supervised machine learning.
+* **SparkBuild** *(Apr 2023)* — Developed a platform for forecasting and optimizing building energy consumption using PyTorch Geometric and PySolar.
+* **Smart Micro-Grid** *(Oct 2022 – May 2023)* — Designed an IoT microgrid architecture for university campuses using renewable energy and Q-learning-based management.
+
+---
+
+## Technical Skills & Training
+
+* **Research & ML:** Reinforcement Learning (PPO, DQN, DDPG, DDQN, IRL), Deep Learning (MLP, LSTM, GRU, GNN, GCN, GAT), Machine Learning (supervised, unsupervised, self-supervised), Multi-Agent Systems (QMAX, IPPO, MAPPO, MADDPG), Adversarial ML (FGSM, PGD, black-box attacks, transfer attacks, adversarial training, consensus-based defense), Generative AI (Ollama, llama.cpp, Transformers, BERT, prompt engineering, RAG, agentic AI, MCP), Surveying, LaTeX.
+* **Programming & Systems:** Python stack (NumPy, pandas, scikit-learn, SciPy, PyTorch / PyTorch Geometric, Wandb, Farama Gymnasium, PettingZoo, VMAS, MPE), parallel computing and optimization (Slurm, CUDA, JAX), version control (Git, GitHub), Networks (TCP/IP, WebSockets, UDP, HTTPS), IoT and embedded platforms (Arduino, Raspberry Pi).
+* **Additional Training:** Winter School on Mean Field Type Game Theory, ENSIAS, Mohammed V University, January 2024.
 
 ---
 
 ## Honors & Awards
 
-* **1st Prize** — *Connected Innovation & Technology X.0 (ICCTX.0)* (2024). Multi-site international innovation contest organized by the UTT Foundation (France), ENSAM Rabat, and Da Nang University. Project: SparkBuild (GCN and genetic optimization). <a href="/assets/images/gallery/icctx1.jpg" target="_blank" class="proof-link"><i class="fas fa-award"></i> Award Ceremony</a>
-* **1st Prize** — *Moroccan Days For Data Science (MDFDS)* (2024). Datathon organized by CODE-ESI. Project: Pharma Wizard (supply-chain demand forecasting). <a href="/assets/images/gallery/mdfds_1.JPG" target="_blank" class="proof-link"><i class="fas fa-award"></i> Award Ceremony</a>
+* **1st Prize** — *Moroccan Days for Data Science Hackathon (MDFDS)*, ESI, May 2024. Project: Pharma Wizard (supply-chain demand forecasting). <a href="/assets/images/gallery/mdfds_1.JPG" target="_blank" class="proof-link"><i class="fas fa-award"></i> Award Ceremony</a>
+* **1st Prize** — *Connected Innovation and Technology X.0 International Contest (ICCTX.0)*, ENSAM Rabat, April 2024. Multi-site international innovation contest organized by the UTT Foundation (France), ENSAM Rabat, and Da Nang University. Project: SparkBuild. <a href="/assets/images/gallery/icctx1.jpg" target="_blank" class="proof-link"><i class="fas fa-award"></i> Award Ceremony</a>
 * **1st Rank & Global Nominee** — *NASA Space Apps Challenge* (Ifrane Section, 2024). Qualified for global international judging for an AI and Earth observation platform optimizing agricultural water allocation.
 * **Tribute for Scientific Excellence** — *ENSIAS Graduation Ceremonies* (2023 & 2024) and *Rabat Science Festival (BNRM)* (2024). <a href="/assets/images/gallery/ensias_2.png" target="_blank" class="proof-link"><i class="fas fa-award"></i> ENSIAS Tribute</a> <a href="/assets/images/gallery/fsr_1.jpg" target="_blank" class="proof-link"><i class="fas fa-award"></i> Science Fair Tribute</a>
-* **3rd Rank & Global Nominee** — *NASA Space Apps Challenge* (Rabat Section, 2023). Recognized for self-supervised exoplanet detection framework.
-* **1st Rank** — *Mines Greenergy AI Competition* (ENIM Rabat, 2023). Reinforcement learning reward optimization for hybrid micro-grids. <a href="/assets/images/gallery/greenenergy_1.JPG" target="_blank" class="proof-link"><i class="fas fa-award"></i> Ceremony</a>
-* **Bronze Medal** — *Game of Codes (GOC)* Competitive Programming Contest (INSEA, 2022). <a href="/assets/images/gallery/goc_1.png" target="_blank" class="proof-link"><i class="fas fa-award"></i> Award</a>
-* **Istihqaq Merit Scholarship** — *Fondation Mohammed VI* (2019). Awarded to top national high-school graduates.
+* **Global Nominee (3rd Place, Rabat)** — *NASA Space Apps Challenge*, 2023 edition. Recognized for self-supervised exoplanet detection framework.
+* **1st Prize** — *Moroccan Greenergy Competition*, ENSMR, February 2023. Reinforcement learning reward optimization for hybrid micro-grids. <a href="/assets/images/gallery/greenenergy_1.JPG" target="_blank" class="proof-link"><i class="fas fa-award"></i> Ceremony</a>
+* **Bronze Medal** — *Game of Codes* competitive programming contest, INSEA, May 2022. <a href="/assets/images/gallery/goc_1.png" target="_blank" class="proof-link"><i class="fas fa-award"></i> Award</a>
+* **Istihqaq Merit Scholarship** — *Fondation Mohammed VI*, 2019. Awarded to top national high-school graduates.
 
 ---
 
-## Past Leadership & Scientific Service
+## Open-Source Contributions
 
-* **Co-Founder & Past President** — *Moroccan Mathematical Community (MMC)* (2022 – 2025)
-  * Co-founded and directed national non-profit dedicated to democratizing mathematical culture, open science, creative pedagogy, and public outreach across Morocco.
-  * Formulated founding bylaws, established institutional partnerships, and directed initiatives in scientific audio-media (MMCast), stealth educational gamification, and community AI/ML workshops.
-* **Deputy President (Collaborations)** — *ENSIAS AI Club* (2022 – 2023)
-  * Coordinated scientific webinars (e.g., ML in Astronomy with Dr. Evgeny Smirnov), student workshops, and institutional sponsorships.
-* **Deputy President (Collaborations)** — *ENSIAS IT Club* (2022 – 2023)
-  * Co-organized inter-school competitive programming camps and the Coders Union network across Moroccan engineering schools.
+* **PettingZoo:** Authored native `SyncParallelVectorEnv` and `AsyncParallelVectorEnv` runners. ([PR #1559](https://github.com/Farama-Foundation/PettingZoo/pull/1559))
+* **Time-LLM:** Contributed an accepted fix to an LLM-call issue affecting resource usage. ([PR #22](https://github.com/KimMeen/Time-LLM/pull/22))
+* **Microsoft Azure documentation:** Corrected typo in tutorial code of Smart OCR. ([PR #121473](https://github.com/MicrosoftDocs/azure-docs/pull/121473))
+
+---
+
+## Leadership & Outreach
+
+* **Founder & President** — *Moroccan Mathematical Community (MMC)* (Mar 2022 – Jul 2026)
+  * Organized the first Moroccan Pi-Day and delivered more than five public workshops on mathematics, AI, and embedded systems.
+* **Deputy President** — *ENSIAS AI Club* (Jun 2022 – Jun 2023)
+  * Mentored more than 30 engineering students on AI projects and coordinated scientific webinars and sponsorships.
+* **Deputy President** — *ENSIAS IT Club* (Jun 2022 – Jun 2023)
+  * Helped establish a network of six computing schools and prepared programming problems and computer-science lectures for programming competitions.
 * **Founder & Director** — *CP² Initiative (Competitive Programming for CPGE)* (2021 – 2023)
   * Directed volunteer training sessions and problem sets to introduce competitive algorithmic problem solving to Moroccan CPGE students.
 
@@ -160,3 +199,12 @@ toc_label: "CV Sections"
 ### Pedagogical Materials & Problem Setting
 * Author of the *ML Handbook: From Theory to Code* (ENSIAS, 2023) and CPGE Computer Science reference guides.
 * Problem setter for competitive programming contests: AIAC (2025), ITholic (2023, 2024, 2025), CP Camp (2023), and MNPC (2022).
+
+---
+
+## Languages
+
+* **Arabic:** Native
+* **French:** Bilingual
+* **English:** B2
+* **Russian:** Basic
